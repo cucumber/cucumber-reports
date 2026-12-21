@@ -45,3 +45,6 @@ yarn-error.log*
 
 # InteliJ IDEA
 /.idea
+
+# Cloudflare build output and generated types
+.cloudflare/
