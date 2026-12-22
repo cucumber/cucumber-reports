@@ -23,7 +23,7 @@ npm run dev
 That brings up:
 
 - [Vite](https://vite.dev/) for the frontend, with hot reloading
-- [Wrangler](https://developers.cloudflare.com/workers/wrangler/) for the Worker and R2 stuff
+- [Cloudflare Vite plugin](https://developers.cloudflare.com/workers/vite-plugin/) for the Worker and R2 stuff
 
 With that done, you should see the landing page at http://localhost:5173.
 
